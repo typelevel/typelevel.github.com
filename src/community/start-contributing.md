@@ -35,7 +35,7 @@ See also the [Contributing to Typelevel Projects](../projects/contributing-guide
 - Expect review feedback, ask questions, adjust your changes, and iterate.
 
 ## Where to Ask for Help
-- Join the [Typelevel Discord](https://discord.gg/typelevel-632277896739946517).
+- Join the [Typelevel Discord][typelevel-discord].
 - Ask in `#starting-contributing` if you're new to contributing.
 - Use library-specific channels like `#cats`, `#cats-effect`, `#fs2`, or `#http4s` for more focused questions.
 - You can also ask directly on a GitHub issue if your question is specific to that issue.
