@@ -35,7 +35,7 @@ Typelevel affiliate projects are encouraged to add the [affiliate project shield
 
 If you have any questions, please don't hesitate to reach out to our community:
 
-- Join the discussion on [Discord](https://discord.gg/typelevel-632277896739946517)
+- Join the discussion on [Discord][typelevel-discord]
 - Contact us via email at hello@typelevel.org
 
 We look forward to welcoming you to our community soon!
